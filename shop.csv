@@ -1,1 +1,24 @@
+bolt_neve	fooldal_url	forras	bizonyossag	statusz	megjegyzes
+klimatechnika.hu	https://klimatechnika.hu/	teszt futÃ¡s	magas	aktiv	Teszt OK: FTXF25F/RXF25F termÃ©koldal, Ã¡r 244000 (microdata). Webshop: webshop.klimatechnika.hu
+webklima.hu	https://www.webklima.hu/	teszt futÃ¡s + ÃrgÃ©p	magas	aktiv	Teszt OK: termÃ©koldal megvan, Ã¡r szÃ¶vegbÅ‘l 244 000. ValÃ³szÃ­nÅ±leg kÃ¶zÃ¶s Ã¼zemeltetÅ‘: webklima.org, webklimashop.hu, klimakereso.hu, klÃ­ma.com
+coolsolar.hu	https://coolsolar.hu/	felhasznÃ¡lÃ³	kÃ¶zepes	ellenorizendo	Shoprenter, Ã¡tenged
+onecoolhungary.hu	https://onecoolhungary.hu/	felhasznÃ¡lÃ³	kÃ¶zepes	ellenorizendo	UNAS, Ã¡tenged
+klimashop.hu	https://klimashop.hu/	felhasznÃ¡lÃ³	kÃ¶zepes	ellenorizendo	WooCommerce, Ã¡tenged
+kazanklima.hu	https://kazanklima.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	Sok Daikin ajÃ¡nlat az ÃrgÃ©pen
+meleget.hu	https://meleget.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	Sok Daikin ajÃ¡nlat az ÃrgÃ©pen
+szaniteresklimacenter.hu	https://szaniteresklimacenter.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	Sok Daikin ajÃ¡nlat az ÃrgÃ©pen
+szerelvenycenter.hu	https://szerelvenycenter.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	Sok Daikin ajÃ¡nlat az ÃrgÃ©pen
+kontaktor.hu	https://kontaktor.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	
+pepita.hu	https://pepita.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	PiactÃ©r jellegÅ± - tÃ¶bb eladÃ³ is lehet
+albaklima.hu	https://albaklima.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	
+grando.hu	https://grando.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	
+momentklima.hu	https://momentklima.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	
+webaruhaz.gazmodulweisz.hu	https://webaruhaz.gazmodulweisz.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	
+gepeszshop.hu	https://gepeszshop.hu/	ÃrgÃ©p eladÃ³lista	alacsony	uj	Csak 1 Daikin ajÃ¡nlat
+powerie.hu	https://powerie.hu/	ÃrgÃ©p eladÃ³lista	alacsony	uj	Csak 1 ajÃ¡nlat
+webklima.org	https://webklima.org/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	ValÃ³szÃ­nÅ±leg a webklima.hu tÃ¼kre - duplikÃ¡ciÃ³
+webklimashop.hu	https://webklimashop.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	ValÃ³szÃ­nÅ±leg a webklima.hu tÃ¼kre - duplikÃ¡ciÃ³
+klimakereso.hu	https://klimakereso.hu/	ÃrgÃ©p eladÃ³lista	kÃ¶zepes	uj	ValÃ³szÃ­nÅ±leg a webklima.hu-val kÃ¶zÃ¶s Ã¼zemeltetÅ‘
+klÃ­ma.com	https://xn--klma-qpa.com/	ÃrgÃ©p eladÃ³lista	alacsony	uj	Ã‰kezetes domain (klÃ­ma.com) - URL ellenÅ‘rizendÅ‘
+klima-most.hu	https://klima-most.hu/	felhasznÃ¡lÃ³	-	kizarva	BotvÃ©delem (403) - nem gyÅ±jthetÅ‘
 
