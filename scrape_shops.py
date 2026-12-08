@@ -109,11 +109,42 @@ def to_int(value):
     return int(digits) if digits else None
 
 
+ACTIVE_VALUES = ("igen", "uj", "új", "aktiv", "aktív", "ellenorizendo", "ellenőrizendő")
+
+
+def fix_mojibake(s):
+    """'ÃrgÃ©p' -> 'Árgép' (rosszul átkódolt UTF-8 javítása)."""
+    if s and ("Ã" in s or "Å" in s):
+        for enc in ("latin-1", "cp1252"):
+            try:
+                return s.encode(enc).decode("utf-8")
+            except (UnicodeEncodeError, UnicodeDecodeError):
+                pass
+    return s
+
+
+def find_shops_file():
+    """A shops.csv-t a tároló gyökerében keresi, ha nincs ott, bárhol a tárolóban."""
+    if SHOPS_FILE.exists():
+        return SHOPS_FILE
+    for p in Path(".").rglob("*"):
+        if p.is_file() and p.name.strip().lower() == "shops.csv":
+            log(f"Figyelem: a shops.csv nem a gyökérben van, hanem itt: {p}")
+            return p
+    log("A tároló gyökerének tartalma: " + ", ".join(repr(x.name) for x in Path(".").iterdir()))
+    raise FileNotFoundError("Nem található shops.csv a tárolóban")
+
+
 def load_shops():
-    with open(SHOPS_FILE, encoding="utf-8-sig") as f:
-        rows = list(csv.DictReader(f, delimiter=";"))
-    active = [r for r in rows if (r.get("aktiv") or "").strip().lower() in ("igen", "uj")]
-    log(f"Mesterlista: {len(rows)} shop, ebből aktív/új: {len(active)}")
+    path = find_shops_file()
+    text = path.read_text(encoding="utf-8-sig")
+    first = text.splitlines()[0] if text else ""
+    delim = max(["\t", ";", ","], key=first.count)          # elválasztó automatikus felismerése
+    rows = list(csv.DictReader(text.splitlines(), delimiter=delim))
+    rows = [{(k or "").strip().lower(): fix_mojibake((v or "").strip()) for k, v in r.items()} for r in rows]
+    status_col = "aktiv" if rows and "aktiv" in rows[0] else "statusz"
+    active = [r for r in rows if r.get(status_col, "").lower() in ACTIVE_VALUES and r.get("fooldal_url")]
+    log(f"Mesterlista: {path} | elválasztó: {repr(delim)} | {len(rows)} shop, ebből futtatandó: {len(active)}")
     return active
 
 
