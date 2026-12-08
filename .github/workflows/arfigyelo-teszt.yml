@@ -6,7 +6,7 @@ on:
 jobs:
   scrape:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Kod letoltese
         uses: actions/checkout@v4
@@ -22,7 +22,7 @@ jobs:
           python -m playwright install --with-deps chromium
 
       - name: Futtatas
-        run: python scrape_test.py
+        run: python scrape_shops.py
 
       - name: Eredmenyek feltoltese
         if: always()
